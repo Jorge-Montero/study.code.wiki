@@ -1,11 +1,11 @@
-create if statement inside a function to return:=> 
-Example
-
-function test (myCondition) {
-  if (myCondition) {
-     return "It was true";
-  }
-  return "It was false";
+1.)Create if statement inside a function to return "Yes, that was true" 
+2.)With parameter (wasThatTrue) when true
+3.)Then the return (false statement) "No, that was false"
+~~~~~~
+function trueOrFalse(wasThatTrue) {
+  // Only change code below this line
+if (wasThatTrue) {
+  return "Yes, that was true";
 }
-test(true);  // returns "It was true"
-test(false); // returns "It was false"
+return "No, that was false";
+}
