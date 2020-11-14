@@ -1,0 +1,1 @@
+returns "equal" when equivalent val and 12 
